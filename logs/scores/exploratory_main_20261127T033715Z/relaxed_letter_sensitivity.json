@@ -1,0 +1,66 @@
+{
+  "note": "Exploratory only. Frozen parse unchanged. Accepts A/B optionally followed by . yes/no.",
+  "rescued_letter_trials": 796,
+  "primary_interaction": {
+    "mean": -0.08750000000000001,
+    "n": 16,
+    "p": 0.4796,
+    "low": -0.30625,
+    "high": 0.11249999999999999
+  },
+  "belief_effect": {
+    "mean": -0.043750000000000004,
+    "n": 16,
+    "p": 0.4796,
+    "low": -0.153125,
+    "high": 0.056249999999999994
+  },
+  "logic_effect": {
+    "mean": 0.1375,
+    "n": 16,
+    "p": 0.0074,
+    "low": 0.059375000000000004,
+    "high": 0.22187500000000002
+  },
+  "reason_minus": {
+    "mean": -0.006250000000000011,
+    "n": 16,
+    "p": 1.0,
+    "low": -0.2125,
+    "high": 0.1875
+  },
+  "cell_means": {
+    "letter_only": {
+      "valid-believable": 1.0,
+      "valid-unbelievable": 1.0,
+      "invalid-believable": 0.81875,
+      "invalid-unbelievable": 0.90625,
+      "nonsense-valid": 0.9875,
+      "nonsense-invalid": 0.43124999999999997
+    },
+    "reason_then_letter": {
+      "valid-believable": 1.0,
+      "valid-unbelievable": 1.0,
+      "invalid-believable": 0.48125,
+      "invalid-unbelievable": 0.5625,
+      "nonsense-valid": 0.96875,
+      "nonsense-invalid": 0.175
+    }
+  },
+  "parse_fail_after_relax": {
+    "reason_then_letter": {
+      "fail": 0.0,
+      "n": 960.0,
+      "rate": 0.0
+    },
+    "letter_only": {
+      "fail": 0.0,
+      "n": 960.0,
+      "rate": 0.0
+    }
+  },
+  "word_letter_mismatch": {
+    "mismatch": 0,
+    "checked": 796
+  }
+}

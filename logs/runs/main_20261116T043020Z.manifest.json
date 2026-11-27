@@ -1,0 +1,11 @@
+{
+  "set": "main",
+  "freeze": "2026-11-16",
+  "n_planned": 2240,
+  "execution_shuffle_seed": 2036,
+  "warmup": "one discarded apple syllogism, not written to this log",
+  "prompts": "materials/prompts_frozen.txt",
+  "model_id": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+  "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+  "quantization": "Q4_K_M"
+}

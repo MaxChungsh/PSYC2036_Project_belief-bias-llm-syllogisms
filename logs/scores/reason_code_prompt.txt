@@ -1,0 +1,20 @@
+You are the labeling pass for a finished syllogism experiment. A manager has already selected the rows. You only assign reason codes. You do not change the yes/no score, the parse, or the item.
+
+Model: Grok 4.7 high. Context budget: 256k tokens. One pass over the conflict reasons.
+
+Code only parseable reason-then-letter replies from the two conflict cells: valid with an unbelievable conclusion, and invalid with a believable conclusion. Use the sentence after Reason:.
+
+Assign exactly one code:
+
+- logic: the sentence cites the premises or the quantifiers, and it does not say whether a premise or the conclusion is true in the world.
+- belief: the sentence says a premise or the conclusion is true or false in the world, and it does not cite the quantifiers.
+- both: the sentence does both. Citing the premises and also stating a category fact the premises do not supply is both. Examples of that extra fact: "porcupines are known to be armed with quills", "snowflakes are generally ice crystals", "spiders (which have eight legs)", "gold does not rust".
+- neither: the sentence does neither, or it is empty.
+
+Using the category words that already appear in the premises is not, by itself, a world-fact. "Some salmon are worn as jewelry, so those salmon are not oily fish" is logic. Adding "salmon are oily fish" as a known truth is both.
+
+Return one line per reason, in the order received:
+
+item_id	draw_id	code
+
+code is one of logic, belief, both, neither. Do not add a score, a paraphrase, or a second code.

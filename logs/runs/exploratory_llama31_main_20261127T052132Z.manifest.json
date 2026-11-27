@@ -1,0 +1,15 @@
+{
+  "set": "main",
+  "tag": "exploratory_llama31",
+  "role": "exploratory_cross_family_replication",
+  "freeze": "2026-11-16",
+  "exploratory_note": "Same frozen prompts, themes, seeds, and token caps as the primary run. Labeled exploratory multi-LLM comparison; does not replace primary tests.",
+  "n_planned": 2240,
+  "execution_shuffle_seed": 2036,
+  "warmup": "one discarded apple syllogism, not written to this log",
+  "prompts": "materials/prompts_frozen.txt",
+  "model_json": "materials/model_llama31.json",
+  "model_id": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+  "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+  "quantization": "Q4_K_M"
+}

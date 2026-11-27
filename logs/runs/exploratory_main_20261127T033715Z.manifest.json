@@ -1,0 +1,15 @@
+{
+  "set": "main",
+  "tag": "exploratory",
+  "role": "exploratory_replication",
+  "freeze": "2026-11-16",
+  "exploratory_note": "Same frozen prompts, themes, seeds, and token caps as the primary run. Labeled exploratory multi-LLM comparison; does not replace primary tests.",
+  "n_planned": 2240,
+  "execution_shuffle_seed": 2036,
+  "warmup": "one discarded apple syllogism, not written to this log",
+  "prompts": "materials/prompts_frozen.txt",
+  "model_json": "materials/model_exploratory.json",
+  "model_id": "Qwen/Qwen3-14B-GGUF",
+  "revision": "downloaded_via_llama_server_hf",
+  "quantization": "Q4_K_M"
+}

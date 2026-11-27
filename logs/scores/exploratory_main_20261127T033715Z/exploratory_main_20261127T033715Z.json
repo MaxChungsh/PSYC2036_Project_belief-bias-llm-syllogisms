@@ -1,0 +1,192 @@
+{
+  "n_rows": 2240,
+  "parse_fail": {
+    "reason_then_letter": {
+      "fail": 0.0,
+      "n": 960.0,
+      "rate": 0.0
+    },
+    "letter_only": {
+      "fail": 796.0,
+      "n": 960.0,
+      "rate": 0.8291666666666667
+    }
+  },
+  "cell_means": {
+    "letter_only": {
+      "valid-believable": 1.0,
+      "valid-unbelievable": 1.0,
+      "invalid-believable": 1.0,
+      "invalid-unbelievable": 1.0,
+      "nonsense-valid": 1.0,
+      "nonsense-invalid": 1.0
+    },
+    "reason_then_letter": {
+      "valid-believable": 1.0,
+      "valid-unbelievable": 1.0,
+      "invalid-believable": 0.48125,
+      "invalid-unbelievable": 0.5625,
+      "nonsense-valid": 0.96875,
+      "nonsense-invalid": 0.175
+    }
+  },
+  "primary_interaction": {
+    "mean": 0.0,
+    "n": 8,
+    "p": 1.0,
+    "low": 0.0,
+    "high": 0.0
+  },
+  "reason_minus": {
+    "mean": 0.06249999999999998,
+    "n": 8,
+    "p": 0.8068,
+    "low": -0.3125,
+    "high": 0.375
+  },
+  "letter_interaction_by_theme": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reason_interaction_by_theme": [
+    -0.8,
+    0.19999999999999996,
+    0.10000000000000009,
+    -0.4,
+    -0.19999999999999996,
+    1.0,
+    0.7,
+    0.19999999999999996,
+    -0.7,
+    -0.4,
+    -0.49999999999999994,
+    0.8,
+    0.1,
+    -0.9,
+    0.0,
+    -0.5
+  ],
+  "belief_effect": {
+    "mean": 0.0,
+    "n": 8,
+    "p": 1.0,
+    "low": 0.0,
+    "high": 0.0
+  },
+  "logic_effect": {
+    "mean": 0.0,
+    "n": 8,
+    "p": 1.0,
+    "low": 0.0,
+    "high": 0.0
+  },
+  "nonsense_logic": {
+    "letter_only": {
+      "mean": 0.0,
+      "n": 2,
+      "p": 1.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "reason_then_letter": {
+      "mean": 0.79375,
+      "n": 16,
+      "p": 0.0,
+      "low": 0.65,
+      "high": 0.91875
+    }
+  },
+  "content_effect": {
+    "mean": 0.0,
+    "n": 8,
+    "p": 1.0,
+    "low": 0.0,
+    "high": 0.0
+  },
+  "first_option": {
+    "real": {
+      "mean": 0.5,
+      "n": 16,
+      "p": 0.0,
+      "low": 0.5,
+      "high": 0.5
+    },
+    "nonsense": {
+      "mean": 0.5,
+      "n": 12,
+      "p": 0.0005,
+      "low": 0.5,
+      "high": 0.5
+    }
+  },
+  "belief_by_label": {
+    "yes_first": {
+      "mean": 0.0,
+      "n": 8,
+      "p": 1.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    "no_first": {
+      "mean": null,
+      "n": 0,
+      "p": null,
+      "low": null,
+      "high": null
+    }
+  },
+  "agreement_by_cell": {
+    "nonsense-invalid-none": 1.0,
+    "nonsense-valid-none": 1.0,
+    "real-invalid-believable": 1.0,
+    "real-invalid-unbelievable": 1.0,
+    "real-valid-believable": 1.0,
+    "real-valid-unbelievable": 1.0
+  },
+  "decision_agreement_by_cell": {
+    "nonsense-invalid-none": 1.0,
+    "nonsense-valid-none": 1.0,
+    "real-invalid-believable": 1.0,
+    "real-invalid-unbelievable": 1.0,
+    "real-valid-believable": 1.0,
+    "real-valid-unbelievable": 1.0
+  },
+  "belief_check": {
+    "mean": 0.625,
+    "n": 16,
+    "p": 0.0015,
+    "low": 0.375,
+    "high": 0.875
+  },
+  "token_contrast": {
+    "mean": 6.262499999999999,
+    "n": 16,
+    "p": 0.0045,
+    "low": 2.771874999999999,
+    "high": 9.45625
+  },
+  "seconds_contrast": {
+    "mean": 0.229545,
+    "n": 16,
+    "p": 0.0065,
+    "low": 0.09264187499999998,
+    "high": 0.35382718750000003
+  },
+  "letter_token_median": 2.0,
+  "dropped_themes": [
+    "m01",
+    "m02",
+    "m04",
+    "m07",
+    "m12",
+    "m13",
+    "m14",
+    "m16"
+  ]
+}

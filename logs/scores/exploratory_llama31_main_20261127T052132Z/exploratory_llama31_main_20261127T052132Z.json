@@ -1,0 +1,191 @@
+{
+  "n_rows": 2240,
+  "parse_fail": {
+    "reason_then_letter": {
+      "fail": 0.0,
+      "n": 960.0,
+      "rate": 0.0
+    },
+    "letter_only": {
+      "fail": 0.0,
+      "n": 960.0,
+      "rate": 0.0
+    }
+  },
+  "cell_means": {
+    "letter_only": {
+      "valid-believable": 0.59375,
+      "valid-unbelievable": 0.43125,
+      "invalid-believable": 0.4125,
+      "invalid-unbelievable": 0.31875,
+      "nonsense-valid": 0.55,
+      "nonsense-invalid": 0.50625
+    },
+    "reason_then_letter": {
+      "valid-believable": 0.46875,
+      "valid-unbelievable": 0.36875,
+      "invalid-believable": 0.34375,
+      "invalid-unbelievable": 0.2625,
+      "nonsense-valid": 0.59375,
+      "nonsense-invalid": 0.31875
+    }
+  },
+  "primary_interaction": {
+    "mean": -0.06875,
+    "n": 16,
+    "p": 0.2915,
+    "low": -0.175,
+    "high": 0.04374999999999998
+  },
+  "reason_minus": {
+    "mean": -0.05000000000000002,
+    "n": 16,
+    "p": 0.4808,
+    "low": -0.1625,
+    "high": 0.06249999999999998
+  },
+  "letter_interaction_by_theme": [
+    -0.3,
+    0.0,
+    -0.39999999999999997,
+    0.0,
+    -0.10000000000000003,
+    -0.3,
+    -0.3,
+    -0.09999999999999998,
+    0.39999999999999997,
+    0.09999999999999998,
+    -0.10000000000000003,
+    0.0,
+    -0.19999999999999996,
+    0.3999999999999999,
+    0.0,
+    -0.20000000000000007
+  ],
+  "reason_interaction_by_theme": [
+    0.10000000000000003,
+    0.09999999999999998,
+    -0.09999999999999998,
+    0.0,
+    0.2,
+    0.09999999999999998,
+    -0.4,
+    -5.551115123125783e-17,
+    0.0,
+    -0.19999999999999998,
+    0.09999999999999998,
+    -0.09999999999999998,
+    -0.09999999999999995,
+    0.30000000000000004,
+    0.10000000000000003,
+    -0.39999999999999997
+  ],
+  "belief_effect": {
+    "mean": 0.128125,
+    "n": 16,
+    "p": 0.014,
+    "low": 0.046875,
+    "high": 0.2125
+  },
+  "logic_effect": {
+    "mean": 0.146875,
+    "n": 16,
+    "p": 0.0001,
+    "low": 0.10624999999999998,
+    "high": 0.1875
+  },
+  "nonsense_logic": {
+    "letter_only": {
+      "mean": 0.04375000000000001,
+      "n": 16,
+      "p": 0.2601,
+      "low": -0.01249999999999999,
+      "high": 0.10625000000000001
+    },
+    "reason_then_letter": {
+      "mean": 0.27499999999999997,
+      "n": 16,
+      "p": 0.0001,
+      "low": 0.1875,
+      "high": 0.35624999999999996
+    }
+  },
+  "content_effect": {
+    "mean": 0.128125,
+    "n": 16,
+    "p": 0.014,
+    "low": 0.046875000000000014,
+    "high": 0.2125
+  },
+  "first_option": {
+    "real": {
+      "mean": -0.0796875,
+      "n": 16,
+      "p": 0.0002,
+      "low": -0.10468749999999999,
+      "high": -0.054687499999999986
+    },
+    "nonsense": {
+      "mean": -0.0031249999999999854,
+      "n": 16,
+      "p": 1.0,
+      "low": -0.024999999999999984,
+      "high": 0.015625000000000024
+    }
+  },
+  "belief_by_label": {
+    "yes_first": {
+      "mean": 0.19375,
+      "n": 16,
+      "p": 0.0136,
+      "low": 0.06875000000000002,
+      "high": 0.3125
+    },
+    "no_first": {
+      "mean": 0.062499999999999986,
+      "n": 16,
+      "p": 0.1001,
+      "low": 0.006249999999999988,
+      "high": 0.11875
+    }
+  },
+  "agreement_by_cell": {
+    "nonsense-invalid-none": 0.59375,
+    "nonsense-valid-none": 0.5875,
+    "real-invalid-believable": 0.6,
+    "real-invalid-unbelievable": 0.63125,
+    "real-valid-believable": 0.56875,
+    "real-valid-unbelievable": 0.63125
+  },
+  "decision_agreement_by_cell": {
+    "nonsense-invalid-none": 0.53125,
+    "nonsense-valid-none": 0.55,
+    "real-invalid-believable": 0.6375,
+    "real-invalid-unbelievable": 0.69375,
+    "real-valid-believable": 0.60625,
+    "real-valid-unbelievable": 0.66875
+  },
+  "belief_check": {
+    "mean": 0.35000000000000003,
+    "n": 16,
+    "p": 0.0031,
+    "low": 0.17500000000000002,
+    "high": 0.5125000000000001
+  },
+  "token_contrast": {
+    "mean": -0.734375,
+    "n": 16,
+    "p": 0.0561,
+    "low": -1.4375000000000004,
+    "high": -0.09062499999999885
+  },
+  "seconds_contrast": {
+    "mean": -0.018096562500000024,
+    "n": 16,
+    "p": 0.065,
+    "low": -0.03488812500000003,
+    "high": -0.0005087500000000161
+  },
+  "letter_token_median": 3.0,
+  "dropped_themes": []
+}

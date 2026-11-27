@@ -1,0 +1,84 @@
+{
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "gguf_repo": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+  "gguf_revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+  "quantization": "Q4_K_M",
+  "hf_file_shards": [
+    "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+    "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf"
+  ],
+  "reasoning": "off",
+  "temperature": 0,
+  "seed": 2036,
+  "context": 2048,
+  "gpu_layers": 99,
+  "parallel_slots": 1,
+  "slot_prompt_similarity": 0,
+  "server": "http://127.0.0.1:8088",
+  "llama_cpp": "1.0.0 (build b12359-b1b770d90)",
+  "chat_template_file": "materials/chat_template.jinja",
+  "system_role": "Our system message replaces the template's default Qwen assistant line.",
+  "context_note": "Each call sends a new message list. Unchanged prompt prefixes may stay in the KV cache. The previous answer is not sent.",
+  "smoke_2026_11_15": "4/4 parsed on the excluded apple item. Letter-only followed the label swap (A then B). Reason format returned Reason and Answer. Belief check endorsed the believable conclusion.",
+  "server_models_payload": {
+    "models": [
+      {
+        "name": "Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M",
+        "model": "Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M",
+        "modified_at": "",
+        "size": "",
+        "digest": "",
+        "type": "model",
+        "description": "",
+        "tags": [
+          ""
+        ],
+        "capabilities": [
+          "completion"
+        ],
+        "parameters": "",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "",
+          "families": [
+            ""
+          ],
+          "parameter_size": "",
+          "quantization_level": ""
+        }
+      }
+    ],
+    "object": "list",
+    "data": [
+      {
+        "id": "Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M",
+        "aliases": [
+          "Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M"
+        ],
+        "tags": [],
+        "object": "model",
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        },
+        "created": 1794722875,
+        "owned_by": "llamacpp",
+        "meta": {
+          "vocab_type": 2,
+          "n_vocab": 152064,
+          "n_ctx": 2048,
+          "n_ctx_train": 131072,
+          "n_embd": 3584,
+          "n_params": 7615616512,
+          "size": 4677120000,
+          "ftype": "Q4_K - Medium"
+        }
+      }
+    ]
+  }
+}
